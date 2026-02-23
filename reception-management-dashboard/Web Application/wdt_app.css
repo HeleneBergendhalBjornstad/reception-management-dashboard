@@ -1,0 +1,219 @@
+/*============================================================
+General Styling 
+============================================================*/ 
+body {
+  font-family: 'Calibri', sans-serif;
+  color: #212529;
+  margin: 0;
+  padding: 0;
+}
+
+
+
+/*============================================================
+NavBar 
+============================================================*/
+.navbar {
+  font-family: 'Consolas', monospace;
+}
+
+/* Make navbar flush left */
+.navbar .container-fluid{
+  padding-left: 0;
+  margin-left: 0;
+}
+
+/* Main menu items */
+.navbar .nav-link,
+.navbar .dropdown-toggle {
+  background-color: #0E8EA8;
+  color: #fff;
+  padding: 8px 15px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Hover effect for main menu */ 
+.navbar .nav-link:hover,
+.navbar .dropdown-toggle:hover {
+  color: #212529; 
+  background-color: #0E8EA8;
+}
+
+/* Keep parent menu dark when dropdown is open */
+.navbar .nav-item.show > .nav-link,
+.navbar .nav-item.show > .dropdown-toggle {
+  background-color: #0E8EA8;
+  color: #212529;
+}
+
+/* Dropdown menu */
+.dropdown-menu {
+  background-color: #83D1E1;
+}
+.dropdown-menu .dropdown-item {
+  color: #212529;
+}
+.dropdown-menu .dropdown-item:hover {
+  background-color: #6bc5d4;
+  color: #212529;
+}
+
+
+
+/*============================================================
+Header
+============================================================*/ 
+.page-header {
+  justify-content: center;
+}
+
+/* Logo image */
+.company-logo {
+  height: 100px;  /* visually balanced with title */
+  width: auto;
+}
+
+/* Main heading */
+.page-title {
+  font-size: 2.5rem;
+  font-weight: normal;
+  color: #212529;
+}
+
+
+
+/*============================================================
+Section Headings
+============================================================*/
+.staff-section h2,
+.schedule-section h2,
+.delivery-section h2 {
+  font-family: 'Calibri', sans-serif;
+  font-weight: normal;
+  font-size: 1.5rem;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+
+
+/*============================================================
+Tables (shared style) 
+============================================================*/
+.table-dashboard {
+  width: 100%;
+  border: 1px solid #212529;
+  border-radius: 10px;
+  overflow: hidden;   /* clip corners */
+  border-collapse: separate;
+  border-spacing: 0;
+  text-align: center;
+}
+
+/* Table cells */
+.table-dashboard td,
+.table-dashboard th {
+  font-family: 'Calibri', sans-serif;
+  background-color: #83D1E1;
+  color: #212529;
+  border: 1px solid #212529;
+  vertical-align: middle;
+  padding: 0.5rem;
+}
+
+/* Table header */
+.table-dashboard th {
+  font-family: 'Consolas', monospace;
+  background-color: #0E8EA8;
+  color: #fff;
+}
+
+
+
+/*============================================================
+Staff Table 
+============================================================*/
+.staff-photo {
+  height: 50px;
+  width: 50px;
+  object-fit: cover;
+}
+
+/* Highlight selected row */
+table.staff-table tbody tr.row-selected,
+table.staff-table tbody tr.row-selected td {
+  background-color: #198754 !important; /* green row */
+  color: #fff !important;
+  cursor: pointer;
+}
+
+
+/*============================================================
+Delivery Table 
+============================================================*/
+
+/* Highlight selected row */
+table.delivery-section tbody tr.row-selected,
+table.delivery-section tbody tr.row-selected td {
+  background-color: #198754 !important;
+  color: #fff !important;
+  cursor: pointer;
+}
+
+/* Delivery board vehicle icons */
+.delivery-section i.bi {
+  font-size: 1.5rem;
+  vertical-align: middle;
+}
+
+
+
+/*============================================================
+Buttons
+============================================================*/
+.btn-positive,
+.btn-negative {
+  font-family: 'Consolas', monospace;
+  border: none;
+  padding: 0.5rem 1.2rem;
+  font-weight: 600;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.2s ease; /* Smooth animation for hover */
+}
+
+/* Positive (green) button */
+.btn-positive {
+  background-color: #198754 !important;
+  color: #fff !important;
+}
+.btn-positive:hover {
+  background-color: #146c43 !important;
+  transform: scale(1.05);              /* Grows slightly */
+  box-shadow: 0 0 10px rgba(25, 135, 84, 0.6); /* Soft glow */
+}
+
+
+/* Negative (red) button */
+.btn-negative {
+  background-color: #dc3545 !important;
+  color: #fff !important;
+}
+.btn-negative:hover {
+  background-color: #b02a37 !important;
+  transform: scale(1.05);
+  box-shadow: 0 0 10px rgba(220, 53, 69, 0.6);
+}
+
+
+
+/*============================================================
+Footer 
+============================================================*/
+.footer {
+  font-family: 'Calibri', sans-serif;
+  color: #212529;
+  text-align: center;
+  font-size: 1rem;
+  padding: 1rem;
+}
